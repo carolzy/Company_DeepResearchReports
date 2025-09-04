@@ -1,0 +1,87 @@
+{
+  "generated_at": "2025-09-04T16:16:44.771201",
+  "summary": {
+    "total_companies": 5,
+    "founder_profiles": 3,
+    "vp_profiles": 2
+  },
+  "companies": [
+    {
+      "company": "Argil",
+      "founder_ceo": {
+        "name": "Co-Founders:",
+        "title": "CEO/Founder",
+        "linkedin": "https://fr.linkedin.com/in/laodis?trk=org-employees"
+      },
+      "vp_engineering": null,
+      "other_executives": [],
+      "company_linkedin": null
+    },
+    {
+      "company": "DreamRP",
+      "founder_ceo": {
+        "name": "Phillip Huang - Founder & CEO",
+        "title": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/philliphuang"
+      },
+      "vp_engineering": {
+        "name": "Phillip Huang - Founder & CEO**\n*   LinkedIn Profile: [https://linkedin.com/in/philliphuang](https://linkedin.com/in/philliphuang)\n*   Background: Studied Computer Science at Harvard and previously worked at Meta. Building DreamRP (YC S24) in the San Francisco Bay Area.\n\n**Nina Hu - Co-founder & CTO",
+        "title": "VP Engineering/CTO",
+        "linkedin": "https://www.linkedin.com/in/nina-hu-91a53577/"
+      },
+      "other_executives": [],
+      "company_linkedin": null
+    },
+    {
+      "company": "Magic_Hour",
+      "founder_ceo": null,
+      "vp_engineering": null,
+      "other_executives": [
+        {
+          "name": "Executive 1",
+          "linkedin": "https://www.linkedin.com/in/runboli/"
+        },
+        {
+          "name": "Executive 2",
+          "linkedin": "https://www.linkedin.com/in/davidhu2000/"
+        },
+        {
+          "name": "Executive 3",
+          "linkedin": "https://www.linkedin.com/in/tremaine-romeo-b6a8b5a2"
+        }
+      ],
+      "company_linkedin": null
+    },
+    {
+      "company": "Nitrode",
+      "founder_ceo": {
+        "name": "Ben Yoonsung Kim - Co-Founder & CEO",
+        "title": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/ben-yoonsung-kim"
+      },
+      "vp_engineering": {
+        "name": "Ben Yoonsung Kim - Co-Founder & CEO**\n- LinkedIn Profile: [https://www.linkedin.com/in/ben-yoonsung-kim](https://www.linkedin.com/in/ben-yoonsung-kim)\n- Background: Previously a Product Manager at Chicago Projection Mapping and a Summer Analyst at Wilson Sonsini Goodrich & Rosati. Studied Information Science at Cornell University.\n\n**Richard Gu - Co-Founder & CTO",
+        "title": "VP Engineering/CTO",
+        "linkedin": "https://www.linkedin.com/in/rgu0114"
+      },
+      "other_executives": [],
+      "company_linkedin": null
+    },
+    {
+      "company": "Overlap",
+      "founder_ceo": null,
+      "vp_engineering": null,
+      "other_executives": [
+        {
+          "name": "Executive 1",
+          "linkedin": "https://www.linkedin.com/in/jonathan-baer-profile](https://www.linkedin.com/posts/jonathan-baer-profile_thanks-to-the-legendary-john-coogan-and-jordi-activity-7294035517799563264-FIMG"
+        },
+        {
+          "name": "Executive 2",
+          "linkedin": "https://www.linkedin.com/in/caseytraina](https://www.linkedin.com/posts/caseytraina_v2-is-out-httpslnkdingkegxe2s-activity-7236836981584883713-F1Ne"
+        }
+      ],
+      "company_linkedin": null
+    }
+  ]
+}

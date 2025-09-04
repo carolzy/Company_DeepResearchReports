@@ -61,6 +61,17 @@ Reports are saved as markdown files in the `research_results/` directory with:
 - Proper source attribution
 - Professional formatting
 
+### Important_clues.md
+
+After batch research completion, an `Important_clues.md` file is automatically generated containing:
+- **Quick access to all LinkedIn profiles** for founders/CEOs and VPs of Engineering
+- **Summary statistics** of profiles found
+- **Organized by company** for easy reference
+- **Quick reference section** with all LinkedIn URLs
+- **JSON version** (`Important_clues.json`) for programmatic access
+
+Perfect for sales outreach and lead generation!
+
 ## API Keys Required
 
 - **Gemini API**: Get from [Google AI Studio](https://makersuite.google.com/app/apikey)
