@@ -112,22 +112,23 @@ def main():
         for file in results_dir.glob("*_research.md"):
             print(f"   - {file.name}")
         
-        # Generate Important_clues file
-        print(f"\n🔍 Extracting LinkedIn profiles...")
+        # Generate LinkedIn files
+        print(f"\n🔍 Extracting LinkedIn profiles and recent posts...")
         try:
             import subprocess
             result = subprocess.run([
-                "python3", "extract_linkedin.py", str(results_dir)
+                "python3", "extract_linkedin_v2.py", str(results_dir)
             ], capture_output=True, text=True, cwd=script_dir)
             
             if result.returncode == 0:
+                print(f"✅ Founder_LinkedIn.md generated successfully!")
                 print(f"✅ Important_clues.md generated successfully!")
-                print(f"📊 LinkedIn profiles extracted for outreach")
+                print(f"📊 LinkedIn profiles and recent posts extracted for outreach")
             else:
-                print(f"⚠️ Warning: Could not generate Important_clues.md")
+                print(f"⚠️ Warning: Could not generate LinkedIn files")
                 print(f"   Error: {result.stderr}")
         except Exception as e:
-            print(f"⚠️ Warning: Could not generate Important_clues.md: {e}")
+            print(f"⚠️ Warning: Could not generate LinkedIn files: {e}")
 
 if __name__ == "__main__":
     main()

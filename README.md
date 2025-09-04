@@ -61,16 +61,22 @@ Reports are saved as markdown files in the `research_results/` directory with:
 - Proper source attribution
 - Professional formatting
 
-### Important_clues.md
+### LinkedIn Files
 
-After batch research completion, an `Important_clues.md` file is automatically generated containing:
-- **Quick access to all LinkedIn profiles** for founders/CEOs and VPs of Engineering
-- **Summary statistics** of profiles found
-- **Organized by company** for easy reference
-- **Quick reference section** with all LinkedIn URLs
-- **JSON version** (`Important_clues.json`) for programmatic access
+After batch research completion, two LinkedIn files are automatically generated:
 
-Perfect for sales outreach and lead generation!
+#### Founder_LinkedIn.md
+- **Simple list of founder/CEO LinkedIn profiles**
+- Clean format for basic outreach
+- Quick reference section with all URLs
+
+#### Important_clues.md
+- **Most recent LinkedIn posts** from founders/CEOs and VPs of Engineering
+- **Perfect timing clues** for outreach - engage when they're active!
+- Direct links to recent posts with context
+- **💡 Outreach tips** for each company
+
+Perfect for sales outreach and lead generation with optimal timing!
 
 ## API Keys Required
 

@@ -1,87 +1,131 @@
-# Important Clues - LinkedIn Profiles for Outreach
+# Important Clues - Recent LinkedIn Posts
 
-*Generated on 2025-09-04 16:16:44*
+*Generated on 2025-09-04 16:19:29*
 
-This file contains extracted LinkedIn profiles of key decision-makers from company research reports.
-Perfect for sales outreach, partnership discussions, and lead generation.
+Most recent LinkedIn posts from founders/CEOs and VPs of Engineering.
+Perfect timing clues for outreach - engage when they're active!
 
 ---
 
 ## Summary
 
-- **Total Companies Researched**: 5
-- **Founder/CEO Profiles Found**: 3
-- **VP Engineering/CTO Profiles Found**: 2
+- **Companies with Recent Posts**: 5
+- **Total Recent Posts Found**: 30
 
 ---
 
-## LinkedIn Profiles by Company
+## Recent LinkedIn Activity by Company
 
 ### Argil
 
-**👤 Co-Founders:** - CEO/Founder
-- LinkedIn: [https://fr.linkedin.com/in/laodis?trk=org-employees](https://fr.linkedin.com/in/laodis?trk=org-employees)
+**Key People:**
+- CEO: (CEO/Founder)
+- Co-Founders: (CEO/Founder)
 
----
+**Recent LinkedIn Activity:**
 
-### DreamRP
+1. **Recent Post**
+   - URL: [https://www.linkedin.com/posts/brivael-le-pogam-bbbb7185_at-argil-we-are-making-gen-ai-models-accessible-activity-7055152009817006080-Mj_d](https://www.linkedin.com/posts/brivael-le-pogam-bbbb7185_at-argil-we-are-making-gen-ai-models-accessible-activity-7055152009817006080-Mj_d)
+   - Context: Argil AI is offering 1000 free credits for first beta test users ()
+   - 💡 **Outreach Tip**: Engage with this recent activity!
 
-**👤 Phillip Huang - Founder & CEO** - Founder/CEO
-- LinkedIn: [https://linkedin.com/in/philliphuang](https://linkedin.com/in/philliphuang)
+2. **Recent Post**
+   - URL: [https://www.linkedin.com/posts/brivael-le-pogam-bbbb7185_at-argil-we-are-making-gen-ai-models-accessible-activity-7055152009817006080-Mj_d](https://www.linkedin.com/posts/brivael-le-pogam-bbbb7185_at-argil-we-are-making-gen-ai-models-accessible-activity-7055152009817006080-Mj_d)
+   - Context: Argil AI is offering 1000 free credits for first beta test users ()
+   - 💡 **Outreach Tip**: Engage with this recent activity!
 
-**⚙️ Phillip Huang - Founder & CEO**
-*   LinkedIn Profile: [https://linkedin.com/in/philliphuang](https://linkedin.com/in/philliphuang)
-*   Background: Studied Computer Science at Harvard and previously worked at Meta. Building DreamRP (YC S24) in the San Francisco Bay Area.
-
-**Nina Hu - Co-founder & CTO** - VP Engineering/CTO
-- LinkedIn: [https://www.linkedin.com/in/nina-hu-91a53577/](https://www.linkedin.com/in/nina-hu-91a53577/)
+3. **Recent Post**
+   - URL: [https://www.linkedin.com/posts/brivael-le-pogam-bbbb7185_developing-argil-is-one-of-the-most-fulfilling-activity-7051492653179265025-oIQ5](https://www.linkedin.com/posts/brivael-le-pogam-bbbb7185_developing-argil-is-one-of-the-most-fulfilling-activity-7051492653179265025-oIQ5)
+   - Context: - Developing Argil is one of the most fulfilling stuff made in my life… | Brivael Le Pogam: https://www.linkedin.com/posts/brivael-le-pogam-bbbb7185_developing-argil-is-one-of-the-most-fulfilling-acti...
+   - 💡 **Outreach Tip**: Engage with this recent activity!
 
 ---
 
 ### Magic Hour
 
-**👔 Executive 1**
-- LinkedIn: [https://www.linkedin.com/in/runboli/](https://www.linkedin.com/in/runboli/)
+**Recent LinkedIn Activity:**
 
-**👔 Executive 2**
-- LinkedIn: [https://www.linkedin.com/in/davidhu2000/](https://www.linkedin.com/in/davidhu2000/)
+1. **Recent Post**
+   - URL: [https://www.linkedin.com/posts/idrismokhtarzada_vice-president-engineering-activity-7181736995533025280-k3nE](https://www.linkedin.com/posts/idrismokhtarzada_vice-president-engineering-activity-7181736995533025280-k3nE](https://www.linkedin.com/posts/idrismokhtarzada_vice-president-engineering-activity-7181736995533025280-k3nE](https://www.linkedin.com/posts/idrismokhtarzada_vice-president-engineering-activity-7181736995533025280-k3nE)
+   - Context: *
+   - 💡 **Outreach Tip**: Engage with this recent activity!
 
-**👔 Executive 3**
-- LinkedIn: [https://www.linkedin.com/in/tremaine-romeo-b6a8b5a2](https://www.linkedin.com/in/tremaine-romeo-b6a8b5a2)
+2. **Recent Post**
+   - URL: [https://www.linkedin.com/posts/davidhu2000_magic-hour-crossed-the-1000000-user-mark-activity-7240438977130872833-pa-h](https://www.linkedin.com/posts/davidhu2000_magic-hour-crossed-the-1000000-user-mark-activity-7240438977130872833-pa-h](https://www.linkedin.com/posts/davidhu2000_magic-hour-crossed-the-1000000-user-mark-activity-7240438977130872833-pa-h](https://www.linkedin.com/posts/davidhu2000_magic-hour-crossed-the-1000000-user-mark-activity-7240438977130872833-pa-h)
+   - Context: *
+   - 💡 **Outreach Tip**: Engage with this recent activity!
+
+3. **Recent Post**
+   - URL: [https://www.linkedin.com/posts/davidhu2000_magic-hour-crossed-the-1000000-user-mark-activity-7240438977130872833-pa-h](https://www.linkedin.com/posts/davidhu2000_magic-hour-crossed-the-1000000-user-mark-activity-7240438977130872833-pa-h)
+   - Context: * [https://www.linkedin.com/posts/davidhu2000_magic-hour-crossed-the-1000000-user-mark-activity-7240438977130872833-pa-h](https://www
+   - 💡 **Outreach Tip**: Engage with this recent activity!
 
 ---
 
 ### Nitrode
 
-**👤 Ben Yoonsung Kim - Co-Founder & CEO** - Founder/CEO
-- LinkedIn: [https://www.linkedin.com/in/ben-yoonsung-kim](https://www.linkedin.com/in/ben-yoonsung-kim)
+**Key People:**
+- Ben Yoonsung Kim - Co-Founder & CEO (Founder/CEO)
+- Richard Gu - Co-Founder & CTO (Founder/CEO)
+- Brian La - Co-Founder & CSO (Founder/CEO)
+- Sejoon Chang - Co-Founder & COO (Founder/CEO)
 
-**⚙️ Ben Yoonsung Kim - Co-Founder & CEO**
-- LinkedIn Profile: [https://www.linkedin.com/in/ben-yoonsung-kim](https://www.linkedin.com/in/ben-yoonsung-kim)
-- Background: Previously a Product Manager at Chicago Projection Mapping and a Summer Analyst at Wilson Sonsini Goodrich & Rosati. Studied Information Science at Cornell University.
+**Recent LinkedIn Activity:**
 
-**Richard Gu - Co-Founder & CTO** - VP Engineering/CTO
-- LinkedIn: [https://www.linkedin.com/in/rgu0114](https://www.linkedin.com/in/rgu0114)
+1. **Recent Post**
+   - URL: [https://www.linkedin.com/posts/nitrode_last-week-we-wrapped-up-y-combinators-w25-activity-7310806166429700096-6cU3](https://www.linkedin.com/posts/nitrode_last-week-we-wrapped-up-y-combinators-w25-activity-7310806166429700096-6cU3)
+   - Context: - Nitrode (YC W25)'s Post - LinkedIn: https://www.linkedin.com/posts/nitrode_last-week-we-wrapped-up-y-combinators-w25-activity-7310806166429700096-6cU3
+   - 💡 **Outreach Tip**: Engage with this recent activity!
+
+2. **Recent Post**
+   - URL: [https://www.linkedin.com/posts/nitrode_were-thrilled-to-announce-that-nitrode-activity-7296661848223883264-LPza](https://www.linkedin.com/posts/nitrode_were-thrilled-to-announce-that-nitrode-activity-7296661848223883264-LPza)
+   - Context: - We’re thrilled to announce that Nitrode (YC W25) is backed by Y… | Nitrode (YC W25): https://www.linkedin.com/posts/nitrode_were-thrilled-to-announce-that-nitrode-activity-7296661848223883264-LPza
+   - 💡 **Outreach Tip**: Engage with this recent activity!
 
 ---
 
 ### Overlap
 
-**👔 Executive 1**
-- LinkedIn: [https://www.linkedin.com/in/jonathan-baer-profile](https://www.linkedin.com/posts/jonathan-baer-profile_thanks-to-the-legendary-john-coogan-and-jordi-activity-7294035517799563264-FIMG](https://www.linkedin.com/in/jonathan-baer-profile](https://www.linkedin.com/posts/jonathan-baer-profile_thanks-to-the-legendary-john-coogan-and-jordi-activity-7294035517799563264-FIMG)
+**Recent LinkedIn Activity:**
 
-**👔 Executive 2**
-- LinkedIn: [https://www.linkedin.com/in/caseytraina](https://www.linkedin.com/posts/caseytraina_v2-is-out-httpslnkdingkegxe2s-activity-7236836981584883713-F1Ne](https://www.linkedin.com/in/caseytraina](https://www.linkedin.com/posts/caseytraina_v2-is-out-httpslnkdingkegxe2s-activity-7236836981584883713-F1Ne)
+1. **Recent Post**
+   - URL: [https://www.linkedin.com/posts/jonathan-baer-profile_thanks-to-the-legendary-john-coogan-and-jordi-activity-7294035517799563264-FIMG](https://www.linkedin.com/posts/jonathan-baer-profile_thanks-to-the-legendary-john-coogan-and-jordi-activity-7294035517799563264-FIMG)
+   - Context: com/in/jonathan-baer-profile](https://www.linkedin.com/posts/jonathan-baer-profile_thanks-to-the-legendary-john-coogan-and-jordi-activity-7294035517799563264-FIMG)
+   - 💡 **Outreach Tip**: Engage with this recent activity!
+
+2. **Recent Post**
+   - URL: [https://www.linkedin.com/posts/caseytraina_v2-is-out-httpslnkdingkegxe2s-activity-7236836981584883713-F1Ne](https://www.linkedin.com/posts/caseytraina_v2-is-out-httpslnkdingkegxe2s-activity-7236836981584883713-F1Ne)
+   - Context: com/in/caseytraina](https://www.linkedin.com/posts/caseytraina_v2-is-out-httpslnkdingkegxe2s-activity-7236836981584883713-F1Ne)
+   - 💡 **Outreach Tip**: Engage with this recent activity!
+
+3. **Recent Post**
+   - URL: [https://www.linkedin.com/posts/y-combinator_overlap-yc-s24-has-raised-19m-in-seed-activity-7292995470576992256-j9Py](https://www.linkedin.com/posts/y-combinator_overlap-yc-s24-has-raised-19m-in-seed-activity-7292995470576992256-j9Py](https://www.linkedin.com/posts/y-combinator_overlap-yc-s24-has-raised-19m-in-seed-activity-7292995470576992256-j9Py](https://www.linkedin.com/posts/y-combinator_overlap-yc-s24-has-raised-19m-in-seed-activity-7292995470576992256-j9Py)
+   - Context: ai/blog/seed-round),
+   - 💡 **Outreach Tip**: Engage with this recent activity!
 
 ---
 
-## Quick Reference - All LinkedIn URLs
+### VideoGen
 
-### Founders & CEOs
-- Argil: https://fr.linkedin.com/in/laodis?trk=org-employees
-- DreamRP: https://linkedin.com/in/philliphuang
-- Nitrode: https://www.linkedin.com/in/ben-yoonsung-kim
+**Recent LinkedIn Activity:**
 
-### VP Engineering & CTOs
-- DreamRP: https://www.linkedin.com/in/nina-hu-91a53577/
-- Nitrode: https://www.linkedin.com/in/rgu0114
+1. **Recent Post**
+   - URL: [https://www.linkedin.com/posts/y-combinator_videogen-yc-s24-is-the-worlds-first-ai-activity-7237912450560356352-3Ynp](https://www.linkedin.com/posts/y-combinator_videogen-yc-s24-is-the-worlds-first-ai-activity-7237912450560356352-3Ynp)
+   - Context: : https://www.linkedin.com/posts/y-combinator_videogen-yc-s24-is-the-worlds-first-ai-activity-7237912450560356352-3Ynp
+   - 💡 **Outreach Tip**: Engage with this recent activity!
+
+2. **Recent Post**
+   - URL: [https://www.linkedin.com/posts/y-combinator_videogen-yc-s24-is-the-worlds-first-ai-activity-7237912450560356352-3Ynp](https://www.linkedin.com/posts/y-combinator_videogen-yc-s24-is-the-worlds-first-ai-activity-7237912450560356352-3Ynp)
+   - Context: : https://www.linkedin.com/posts/y-combinator_videogen-yc-s24-is-the-worlds-first-ai-activity-7237912450560356352-3Ynp
+   - 💡 **Outreach Tip**: Engage with this recent activity!
+
+---
+
+## Companies Without Recent Posts Found
+
+*Consider checking their LinkedIn profiles directly for recent activity*
+
+### DreamRP
+- Phillip Huang - Founder & CEO: [https://linkedin.com/in/philliphuang](https://linkedin.com/in/philliphuang)
+- Nina Hu - Co-founder & CTO: [https://www.linkedin.com/in/nina-hu-91a53577/](https://www.linkedin.com/in/nina-hu-91a53577/)
+
