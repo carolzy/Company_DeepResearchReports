@@ -1,0 +1,255 @@
+[
+  {
+    "name": "Scott Wu",
+    "title": "CEO & Co-founder",
+    "company": "Cognition Labs (Devin AI)",
+    "url": "https://www.linkedin.com/in/scott-wu-8b94ab96",
+    "pointers": [
+      "https://www.lennysnewsletter.com/p/how-devin-replaces-your-junior-engineers",
+      "https://www.linkedin.com/news/story/cognition-reaches-102b-valuation-6569916/",
+      "https://www.forbes.com/sites/rashishrivastava/2024/12/02/cognition-scott-wu-devin-ai/",
+      "https://www.linkedin.com/posts/lennyrachitsky_new-episode-with-scott-wu-ceo-and-co-founder-activity-7324831416880390144-nnrf",
+      "Just saw your recent interview on Lenny's Newsletter about Devin - truly impressive stuff!",
+      "Congrats on the recent $10.2B valuation, it's a testament to the incredible work you're doing.",
+      "Your background as a 3x IOI gold medalist is inspiring and shows your deep commitment to solving complex problems."
+    ],
+    "message": [
+      "Hi Scott,",
+      "",
+      "I was incredibly impressed by your recent interview on Lenny's Newsletter about how Devin is revolutionizing software development. Your vision for autonomous AI engineers is truly groundbreaking.",
+      "",
+      "At Novita.ai, we provide cost-effective GPU infrastructure and 200+ AI model APIs that could help Devin scale more efficiently. Our agent sandbox environment is specifically designed for autonomous AI development, and our serverless GPUs starting at $0.18/hour could significantly reduce your compute costs as you scale.",
+      "",
+      "I'd be thrilled to connect and explore how we can help you build the infrastructure for the future of coding.",
+      "",
+      "Best,",
+      "Junyu"
+    ]
+  },
+  {
+    "name": "Matt McClernan",
+    "title": "CEO",
+    "company": "Augment Code",
+    "url": "https://www.linkedin.com/in/mattmcclernan",
+    "pointers": [
+      "https://www.linkedin.com/posts/mattmcclernan_im-thrilled-to-be-stepping-into-the-role-activity-7353079091970891777-K2ge",
+      "https://www.youtube.com/watch?v=eH_G-HMkkFc",
+      "https://www.linkedin.com/posts/scottdietzen_today-marks-an-exciting-milestone-for-augment-activity-7353076422631960579-GgcB",
+      "Congrats on stepping into the CEO role at Augment Code!",
+      "Your VoiceMode feature is a brilliant example of the future of developer interaction.",
+      "The recent $227M funding round shows incredible confidence in your vision."
+    ],
+    "message": [
+      "Hi Matt,",
+      "",
+      "Congratulations on stepping into the CEO role at Augment Code! I've been following your work on VoiceMode and the 200K token context - it's a fantastic step towards more natural developer experiences.",
+      "",
+      "At Novita.ai, we provide GPU infrastructure and AI model APIs that could help you scale Augment Code more cost-effectively. Our voice model APIs could enhance VoiceMode, while our serverless GPU platform could handle your inference workloads at a fraction of traditional cloud costs.",
+      "",
+      "I'd love to connect and explore how we can help you optimize your AI infrastructure costs while scaling.",
+      "",
+      "Best,",
+      "Junyu"
+    ]
+  },
+  {
+    "name": "Dror Weiss",
+    "title": "CEO & Co-Founder",
+    "company": "Tabnine",
+    "url": "https://il.linkedin.com/in/drorwe",
+    "pointers": [
+      "https://www.linkedin.com/posts/drorwe_tabnine-chat-is-here-activity-7080186215496392704-gQc_",
+      "https://www.tabnine.com/blog/author/dror/",
+      "Congrats on winning the 'Best Innovation in AI Coding 2025' award for your Code Review Agent!",
+      "Your focus on a security-first approach to AI code completion is something we deeply admire.",
+      "I saw your recent posts on the impact of generative AI on developers and completely agree with your insights."
+    ],
+    "message": [
+      "Hi Dror,",
+      "",
+      "Congratulations on winning the 'Best Innovation in AI Coding 2025' award for your Code Review Agent! Your focus on a security-first approach to AI code completion is something we deeply admire at Novita.ai.",
+      "",
+      "At Novita.ai, we provide secure, cost-effective GPU infrastructure and 200+ AI model APIs that could help Tabnine scale more efficiently while maintaining your security standards. Our enterprise-grade security and competitive pricing could significantly reduce your AI infrastructure costs.",
+      "",
+      "I'd love to connect and explore how we can help you optimize infrastructure costs while maintaining Tabnine's security-first approach.",
+      "",
+      "Best,",
+      "Junyu"
+    ]
+  },
+  {
+    "name": "Quinn Slack",
+    "title": "CEO & Co-founder",
+    "company": "Sourcegraph Cody",
+    "url": "https://www.linkedin.com/in/quinnslack",
+    "pointers": [
+      "https://newsletter.pragmaticengineer.com/p/quinn-slack-efficient-scalups",
+      "https://www.amplifypartners.com/barrchives/the-context-problem-that-built-a-2-6b-developer-platform-with-quinn-slack-ceo-of-sourcegraph",
+      "Your insights on 'The Context Problem' that built a $2.6B developer platform are brilliant.",
+      "I saw your interview on The Pragmatic Engineer about efficient scale-ups - great insights on building sustainable growth.",
+      "Sourcegraph's approach to code intelligence and search is transforming how developers work with large codebases."
+    ],
+    "message": [
+      "Hi Quinn,",
+      "",
+      "Your insights on 'The Context Problem' that built a $2.6B developer platform really resonated with me. The challenge of understanding large codebases is something every developer faces daily.",
+      "",
+      "At Novita.ai, we provide cost-effective GPU infrastructure and AI model APIs that could help Sourcegraph Cody scale more efficiently. Our competitive pricing and reliable infrastructure could significantly reduce your AI inference costs while maintaining the performance developers expect.",
+      "",
+      "I'd love to connect and explore how we can help you optimize infrastructure costs while scaling Cody's capabilities.",
+      "",
+      "Best,",
+      "Junyu"
+    ]
+  },
+  {
+    "name": "Spiros Xanthos",
+    "title": "Co-founder",
+    "company": "Resolve.ai",
+    "url": "",
+    "pointers": [
+      "Congrats on the recent $35M seed round led by Greylock!",
+      "Your approach to AI-powered software engineering is exactly what the industry needs.",
+      "The focus on helping engineering teams ship faster while maintaining quality is brilliant."
+    ],
+    "message": [
+      "Hi Spiros,",
+      "",
+      "Congratulations on the recent $35M seed round led by Greylock! Your approach to AI-powered software engineering that helps teams ship faster while maintaining quality is exactly what the industry needs.",
+      "",
+      "At Novita.ai, we provide cost-effective GPU infrastructure and AI model APIs that could help Resolve.ai scale more efficiently. Our competitive pricing and reliable performance could significantly reduce your AI infrastructure costs as you grow.",
+      "",
+      "I'd love to connect and explore how we can help you optimize infrastructure costs while scaling your AI-powered engineering platform.",
+      "",
+      "Best,",
+      "Junyu"
+    ]
+  },
+  {
+    "name": "Salim Ramji",
+    "title": "CEO",
+    "company": "Vanguard",
+    "url": "",
+    "pointers": [
+      "https://www.bloomberg.com/news/features/2025-07-14/vanguard-ceo-salim-ramji-is-enjoying-life-after-blackrock",
+      "https://vista.today/2025/08/vanguard-salim-ramji-bogle-principles/",
+      "Congratulations on your appointment as CEO of Vanguard!",
+      "Your transition from BlackRock to leading Vanguard shows incredible leadership capability.",
+      "I admire your commitment to maintaining Bogle's principles while modernizing the firm."
+    ],
+    "message": [
+      "Hi Salim,",
+      "",
+      "Congratulations on your appointment as CEO of Vanguard! Your transition from BlackRock and commitment to maintaining Bogle's principles while modernizing the firm is truly inspiring.",
+      "",
+      "At Novita.ai, we provide enterprise-grade AI infrastructure that could help Vanguard modernize its technology stack cost-effectively. Our secure, scalable GPU infrastructure and AI model APIs could support Vanguard's digital transformation while maintaining the cost efficiency that's core to your mission.",
+      "",
+      "I'd be honored to connect and explore how we can help Vanguard leverage AI infrastructure efficiently and cost-effectively.",
+      "",
+      "Best,",
+      "Junyu"
+    ]
+  },
+  {
+    "name": "Caterina Kiehntopf",
+    "title": "COO & Co-founder",
+    "company": "Dexter (YC F24)",
+    "url": "https://www.linkedin.com/in/caterina-kiehntopf",
+    "pointers": [
+      "https://www.linkedin.com/posts/caterina-kiehntopf_startup-nocode-automation-activity-7255631297685901312-58BG",
+      "Congrats on being part of YC F24 batch!",
+      "Your background in no-code automation is perfect for democratizing AI workflows.",
+      "Dexter's approach to making AI accessible to non-technical users is brilliant."
+    ],
+    "message": [
+      "Hi Caterina,",
+      "",
+      "Congratulations on being part of YC F24 batch! Your background in no-code automation is perfect for democratizing AI workflows and making them accessible to everyone.",
+      "",
+      "At Novita.ai, we provide cost-effective GPU infrastructure and 200+ AI model APIs that could help Dexter scale more efficiently. Our easy-to-use APIs and competitive pricing could significantly reduce your infrastructure costs as you grow your no-code AI platform.",
+      "",
+      "I'd love to connect and explore how we can help you build cost-effective AI infrastructure for Dexter's automation platform.",
+      "",
+      "Best,",
+      "Junyu"
+    ]
+  },
+  {
+    "name": "Charlene Wang",
+    "title": "CEO & Co-founder",
+    "company": "Ember (YC F24)",
+    "url": "https://www.linkedin.com/in/hsinleiwang",
+    "pointers": [
+      "https://www.linkedin.com/posts/hsinleiwang_im-beyond-excited-to-share-this-milestone-activity-7252051733428740096-F0HN",
+      "Congrats on being part of YC F24 batch!",
+      "Your excitement about reaching this milestone is infectious and inspiring.",
+      "Ember's approach to AI-powered solutions shows great potential."
+    ],
+    "message": [
+      "Hi Charlene,",
+      "",
+      "Congratulations on being part of YC F24 batch! Your excitement about reaching this milestone is infectious and shows the passion that drives great startups.",
+      "",
+      "At Novita.ai, we provide cost-effective GPU infrastructure and AI model APIs that could help Ember scale more efficiently. Our competitive pricing and reliable performance could significantly reduce your AI infrastructure costs as you grow.",
+      "",
+      "I'd love to connect and explore how we can help you optimize infrastructure costs while scaling Ember's AI-powered platform.",
+      "",
+      "Best,",
+      "Junyu"
+    ]
+  },
+  {
+    "name": "Dr. Usama Syed",
+    "title": "CEO & Co-founder",
+    "company": "FutureClinic (YC F24)",
+    "url": "https://www.linkedin.com/in/usama-syed-md-419b0078",
+    "pointers": [
+      "https://www.ycombinator.com/launches/MJT-futureclinic-healthcare-that-s-99-ai-1-doctor",
+      "https://www.youtube.com/@usamasyed/posts",
+      "https://www.instagram.com/usamasyed/",
+      "Your vision for a 99% AI-powered healthcare model is truly revolutionary.",
+      "As a fellow founder, I admire your commitment to making healthcare more accessible.",
+      "Your dermatology content on YouTube is fantastic and shows your dedication to patient education."
+    ],
+    "message": [
+      "Hi Dr. Syed,",
+      "",
+      "Your vision for a 99% AI-powered healthcare model is truly revolutionary. As a fellow founder, I admire your commitment to making healthcare more accessible to everyone.",
+      "",
+      "At Novita.ai, we provide comprehensive AI infrastructure including voice models, image generation, and cost-effective GPU resources that would be perfect for FutureClinic's AI-first approach. Our platform could power your voice interfaces, medical image analysis, and AI consultations while maintaining healthcare compliance standards.",
+      "",
+      "I'd be thrilled to connect and explore how we can help you build the infrastructure for the future of healthcare.",
+      "",
+      "Best,",
+      "Junyu"
+    ]
+  },
+  {
+    "name": "Winston Weinberg",
+    "title": "CEO & Co-founder",
+    "company": "Harvey",
+    "url": "https://www.linkedin.com/in/winston-weinberg",
+    "pointers": [
+      "https://www.linkedin.com/feed/update/urn:li:activity:7282081006864478208/",
+      "https://www.linkedin.com/posts/winston-weinberg_excited-to-share-harvey-has-been-recognized-activity-7184237439362691073-KPaC",
+      "https://fortune.com/2025/06/23/harvey-raises-300-million-at-5-billion-valuation-to-be-legal-ai-for-lawyers-worldwide/",
+      "https://techstartups.com/2025/08/04/legal-ai-startup-harvey-hits-100m-arr-and-5b-valuation-just-3-years-after-launch/",
+      "https://inferencebysequoia.substack.com/p/how-ai-breakout-harvey-is-transforming-749",
+      "Congrats on Harvey's incredible 2024 - reaching $5B valuation and $100M ARR in just 3 years!",
+      "Your recent partnership with Repsol shows Harvey's expanding reach beyond traditional law firms.",
+      "I saw your 2024 Year in Review post - truly remarkable milestones for the team."
+    ],
+    "message": [
+      "Hi Winston,",
+      "",
+      "Congrats on Harvey's incredible 2024 - reaching $5B valuation and $100M ARR in just 3 years is truly remarkable! Your recent partnership with Repsol shows how Harvey is expanding beyond traditional law firms into new frontiers.",
+      "",
+      "At Novita.ai, we provide enterprise-grade GPU infrastructure and 200+ AI model APIs that could help Harvey scale more cost-effectively. Our custom deployment options and competitive pricing could significantly reduce your AI infrastructure costs as you expand to serve more enterprise customers globally.",
+      "",
+      "I'd love to connect and explore how we can help you optimize infrastructure costs while scaling Harvey's legal AI platform.",
+      "",
+      "Best,",
+      "Junyu"
+    ]
+  }
+]
